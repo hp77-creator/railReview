@@ -1,0 +1,16 @@
+{{ define "content" }}
+<div class="hero">
+    <h1>Share your train journey.</h1>
+    <p>Honest reviews from actual passengers across India.</p>
+    
+    <div class="search-box">
+        <input type="text" placeholder="Enter Train Number (e.g., 12951) or Name..." 
+               name="query" 
+               hx-get="/search" 
+               hx-trigger="keyup changed delay:500ms" 
+               hx-target="#search-results">
+    </div>
+    
+    <div id="search-results"></div>
+</div>
+{{ end }}
